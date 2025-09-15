@@ -47,29 +47,13 @@ function somar(a, b) {
     }
   }
   
-  // =======================
-  // Tabuada com prompt
-  // =======================
-  
-  // Se rodar no navegador, descomente o trecho abaixo
-  /*
-  let numero = parseInt(prompt("Digite um número para ver a tabuada:"));
-  console.log(`\nTabuada do ${numero}:`);
-  for (let i = 1; i <= 10; i++) {
-    console.log(`${numero} x ${i} = ${numero * i}`);
-  }
-  */
-  
-  // Para testar direto no console sem prompt:
+ 
   let numero = 7;
   console.log(`\nTabuada do ${numero}:`);
   for (let i = 1; i <= 10; i++) {
     console.log(`${numero} x ${i} = ${numero * i}`);
   }
-  
-  // =======================
-  // Testando funções
-  // =======================
+ 
   console.log("\nTestando funções:");
   console.log("Somar 5 + 3 =", somar(5, 3));
   console.log("O número 4 é par?", ehPar(4));
